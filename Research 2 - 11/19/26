@@ -5,7 +5,7 @@
     "colab": {
       "provenance": [],
       "mount_file_id": "1ryw0z37QkOCOA3SEKvglkww9CUUOqmG7",
-      "authorship_tag": "ABX9TyPsX+3oYAf1lI7WzxxPaXfx",
+      "authorship_tag": "ABX9TyO5Fb1YidHuljXLs1Sta/0W",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -14,6 +14,356 @@
     },
     "language_info": {
       "name": "python"
+    },
+    "widgets": {
+      "application/vnd.jupyter.widget-state+json": {
+        "version_major": 2,
+        "version_minor": 0,
+        "state": {
+          "7032e4dc61604ef8b457f135566dd660": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "HBoxModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_dom_classes": [],
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "HBoxModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/controls",
+              "_view_module_version": "1.5.0",
+              "_view_name": "HBoxView",
+              "box_style": "",
+              "children": [
+                "IPY_MODEL_8dee2dc873e74ec58cba94236eeaff47",
+                "IPY_MODEL_4a0b070c03e44e1e82c53508b131eb71",
+                "IPY_MODEL_e8371b7ed0a14a5dacb0f54bb40a9b6a"
+              ],
+              "layout": "IPY_MODEL_7b43d12974e74331891fdbf9917268d8"
+            }
+          },
+          "8dee2dc873e74ec58cba94236eeaff47": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "HTMLModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_dom_classes": [],
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "HTMLModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/controls",
+              "_view_module_version": "1.5.0",
+              "_view_name": "HTMLView",
+              "description": "",
+              "description_tooltip": null,
+              "layout": "IPY_MODEL_d192c83a21dd4c698ff79c1de7790b78",
+              "placeholder": "​",
+              "style": "IPY_MODEL_eb2e3ca43fa94920a2f84d779aa78d62",
+              "value": "ElementProperty: 100%"
+            }
+          },
+          "4a0b070c03e44e1e82c53508b131eb71": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "FloatProgressModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_dom_classes": [],
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "FloatProgressModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/controls",
+              "_view_module_version": "1.5.0",
+              "_view_name": "ProgressView",
+              "bar_style": "success",
+              "description": "",
+              "description_tooltip": null,
+              "layout": "IPY_MODEL_5ca1efc9e0094aeaa7626b0836e4a03d",
+              "max": 3606,
+              "min": 0,
+              "orientation": "horizontal",
+              "style": "IPY_MODEL_dc8d9f8d94bb4f3eb8408d22fcde2e38",
+              "value": 3606
+            }
+          },
+          "e8371b7ed0a14a5dacb0f54bb40a9b6a": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "HTMLModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_dom_classes": [],
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "HTMLModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/controls",
+              "_view_module_version": "1.5.0",
+              "_view_name": "HTMLView",
+              "description": "",
+              "description_tooltip": null,
+              "layout": "IPY_MODEL_5bd6469dccd145738f474706a8871cba",
+              "placeholder": "​",
+              "style": "IPY_MODEL_6da83ef4f12747a9a559d71adcba66f9",
+              "value": " 3606/3606 [00:21&lt;00:00, 138.89it/s]"
+            }
+          },
+          "7b43d12974e74331891fdbf9917268d8": {
+            "model_module": "@jupyter-widgets/base",
+            "model_name": "LayoutModel",
+            "model_module_version": "1.2.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/base",
+              "_model_module_version": "1.2.0",
+              "_model_name": "LayoutModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "LayoutView",
+              "align_content": null,
+              "align_items": null,
+              "align_self": null,
+              "border": null,
+              "bottom": null,
+              "display": null,
+              "flex": null,
+              "flex_flow": null,
+              "grid_area": null,
+              "grid_auto_columns": null,
+              "grid_auto_flow": null,
+              "grid_auto_rows": null,
+              "grid_column": null,
+              "grid_gap": null,
+              "grid_row": null,
+              "grid_template_areas": null,
+              "grid_template_columns": null,
+              "grid_template_rows": null,
+              "height": null,
+              "justify_content": null,
+              "justify_items": null,
+              "left": null,
+              "margin": null,
+              "max_height": null,
+              "max_width": null,
+              "min_height": null,
+              "min_width": null,
+              "object_fit": null,
+              "object_position": null,
+              "order": null,
+              "overflow": null,
+              "overflow_x": null,
+              "overflow_y": null,
+              "padding": null,
+              "right": null,
+              "top": null,
+              "visibility": null,
+              "width": null
+            }
+          },
+          "d192c83a21dd4c698ff79c1de7790b78": {
+            "model_module": "@jupyter-widgets/base",
+            "model_name": "LayoutModel",
+            "model_module_version": "1.2.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/base",
+              "_model_module_version": "1.2.0",
+              "_model_name": "LayoutModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "LayoutView",
+              "align_content": null,
+              "align_items": null,
+              "align_self": null,
+              "border": null,
+              "bottom": null,
+              "display": null,
+              "flex": null,
+              "flex_flow": null,
+              "grid_area": null,
+              "grid_auto_columns": null,
+              "grid_auto_flow": null,
+              "grid_auto_rows": null,
+              "grid_column": null,
+              "grid_gap": null,
+              "grid_row": null,
+              "grid_template_areas": null,
+              "grid_template_columns": null,
+              "grid_template_rows": null,
+              "height": null,
+              "justify_content": null,
+              "justify_items": null,
+              "left": null,
+              "margin": null,
+              "max_height": null,
+              "max_width": null,
+              "min_height": null,
+              "min_width": null,
+              "object_fit": null,
+              "object_position": null,
+              "order": null,
+              "overflow": null,
+              "overflow_x": null,
+              "overflow_y": null,
+              "padding": null,
+              "right": null,
+              "top": null,
+              "visibility": null,
+              "width": null
+            }
+          },
+          "eb2e3ca43fa94920a2f84d779aa78d62": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "DescriptionStyleModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "DescriptionStyleModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "StyleView",
+              "description_width": ""
+            }
+          },
+          "5ca1efc9e0094aeaa7626b0836e4a03d": {
+            "model_module": "@jupyter-widgets/base",
+            "model_name": "LayoutModel",
+            "model_module_version": "1.2.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/base",
+              "_model_module_version": "1.2.0",
+              "_model_name": "LayoutModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "LayoutView",
+              "align_content": null,
+              "align_items": null,
+              "align_self": null,
+              "border": null,
+              "bottom": null,
+              "display": null,
+              "flex": null,
+              "flex_flow": null,
+              "grid_area": null,
+              "grid_auto_columns": null,
+              "grid_auto_flow": null,
+              "grid_auto_rows": null,
+              "grid_column": null,
+              "grid_gap": null,
+              "grid_row": null,
+              "grid_template_areas": null,
+              "grid_template_columns": null,
+              "grid_template_rows": null,
+              "height": null,
+              "justify_content": null,
+              "justify_items": null,
+              "left": null,
+              "margin": null,
+              "max_height": null,
+              "max_width": null,
+              "min_height": null,
+              "min_width": null,
+              "object_fit": null,
+              "object_position": null,
+              "order": null,
+              "overflow": null,
+              "overflow_x": null,
+              "overflow_y": null,
+              "padding": null,
+              "right": null,
+              "top": null,
+              "visibility": null,
+              "width": null
+            }
+          },
+          "dc8d9f8d94bb4f3eb8408d22fcde2e38": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "ProgressStyleModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "ProgressStyleModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "StyleView",
+              "bar_color": null,
+              "description_width": ""
+            }
+          },
+          "5bd6469dccd145738f474706a8871cba": {
+            "model_module": "@jupyter-widgets/base",
+            "model_name": "LayoutModel",
+            "model_module_version": "1.2.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/base",
+              "_model_module_version": "1.2.0",
+              "_model_name": "LayoutModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "LayoutView",
+              "align_content": null,
+              "align_items": null,
+              "align_self": null,
+              "border": null,
+              "bottom": null,
+              "display": null,
+              "flex": null,
+              "flex_flow": null,
+              "grid_area": null,
+              "grid_auto_columns": null,
+              "grid_auto_flow": null,
+              "grid_auto_rows": null,
+              "grid_column": null,
+              "grid_gap": null,
+              "grid_row": null,
+              "grid_template_areas": null,
+              "grid_template_columns": null,
+              "grid_template_rows": null,
+              "height": null,
+              "justify_content": null,
+              "justify_items": null,
+              "left": null,
+              "margin": null,
+              "max_height": null,
+              "max_width": null,
+              "min_height": null,
+              "min_width": null,
+              "object_fit": null,
+              "object_position": null,
+              "order": null,
+              "overflow": null,
+              "overflow_x": null,
+              "overflow_y": null,
+              "padding": null,
+              "right": null,
+              "top": null,
+              "visibility": null,
+              "width": null
+            }
+          },
+          "6da83ef4f12747a9a559d71adcba66f9": {
+            "model_module": "@jupyter-widgets/controls",
+            "model_name": "DescriptionStyleModel",
+            "model_module_version": "1.5.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/controls",
+              "_model_module_version": "1.5.0",
+              "_model_name": "DescriptionStyleModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "StyleView",
+              "description_width": ""
+            }
+          }
+        }
+      }
     }
   },
   "cells": [
@@ -29,29 +379,11 @@
     },
     {
       "cell_type": "code",
-      "execution_count": null,
+      "execution_count": 2,
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "id": "JHg7JfBIU4rn",
-        "outputId": "dc7a7e2f-6d11-4abd-86ea-6056e08c9fcd"
+        "id": "JHg7JfBIU4rn"
       },
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\n",
-            "  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\n",
-            "  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\n",
-            "  Building wheel for bibtexparser (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\n",
-            "\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n",
-            "google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\u001b[0m\u001b[31m\n",
-            "\u001b[0m"
-          ]
-        }
-      ],
+      "outputs": [],
       "source": [
         "!pip install -q mp-api matminer pymatgen xgboost optuna"
       ]
@@ -67,7 +399,7 @@
       "metadata": {
         "id": "CDsokHrNVBRd"
       },
-      "execution_count": null,
+      "execution_count": 3,
       "outputs": []
     },
     {
@@ -80,21 +412,15 @@
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
-        "outputId": "10af74be-c5f7-4d7a-99cb-78c0e782c856"
+        "outputId": "c6b35e1e-47be-4e0b-f326-6444cc1ad671"
       },
-      "execution_count": null,
+      "execution_count": 5,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "[mp_summary.zip]\n",
-            "  End-of-central-directory signature not found.  Either this file is not\n",
-            "  a zipfile, or it constitutes one disk of a multi-part archive.  In the\n",
-            "  latter case the central directory and zipfile comment will be found on\n",
-            "  the last disk(s) of this archive.\n",
-            "unzip:  cannot find zipfile directory in one of mp_summary.zip or\n",
-            "        mp_summary.zip.zip, and cannot find mp_summary.zip.ZIP, period.\n"
+            "unzip:  cannot find or open mp_summary.zip, mp_summary.zip.zip or mp_summary.zip.ZIP.\n"
           ]
         }
       ]
@@ -429,12 +755,12 @@
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 746
+          "height": 622
         },
         "id": "e5eUlibglWRq",
-        "outputId": "608f637c-d3d0-4779-ece1-c1866ac2bb54"
+        "outputId": "0a32fbb4-66e3-44e6-9ed4-0be5bafcc548"
       },
-      "execution_count": null,
+      "execution_count": 10,
       "outputs": [
         {
           "output_type": "stream",
@@ -442,25 +768,7 @@
           "text": [
             "154377 Materials Project records loaded from 155 files\n",
             "4604 measured compounds, 2481 have a likely_mpid\n",
-            "0 repeated formulas in the measured table\n"
-          ]
-        },
-        {
-          "output_type": "stream",
-          "name": "stderr",
-          "text": [
-            "/usr/lib/python3.13/functools.py:1025: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.\n",
-            "  val = self.func(instance)\n",
-            "/usr/lib/python3.13/functools.py:1025: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.\n",
-            "  val = self.func(instance)\n",
-            "/usr/lib/python3.13/functools.py:1025: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.\n",
-            "  val = self.func(instance)\n"
-          ]
-        },
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
+            "0 repeated formulas in the measured table\n",
             "\n",
             "rows: 4604\n",
             "match_method\n",
@@ -504,7 +812,7 @@
             ],
             "text/html": [
               "\n",
-              "  <div id=\"df-b8d2fec5-8660-45ca-8161-d9b12e573576\" class=\"colab-df-container\">\n",
+              "  <div id=\"df-aca88677-1a22-4615-89a9-eda579d211d9\" class=\"colab-df-container\">\n",
               "    <div>\n",
               "<style scoped>\n",
               "    .dataframe tbody tr th:only-of-type {\n",
@@ -589,7 +897,7 @@
               "    <div class=\"colab-df-buttons\">\n",
               "\n",
               "  <div class=\"colab-df-container\">\n",
-              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-b8d2fec5-8660-45ca-8161-d9b12e573576')\"\n",
+              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-aca88677-1a22-4615-89a9-eda579d211d9')\"\n",
               "            title=\"Convert this dataframe to an interactive table.\"\n",
               "            style=\"display:none;\">\n",
               "\n",
@@ -641,12 +949,12 @@
               "\n",
               "    <script>\n",
               "      const buttonEl =\n",
-              "        document.querySelector('#df-b8d2fec5-8660-45ca-8161-d9b12e573576 button.colab-df-convert');\n",
+              "        document.querySelector('#df-aca88677-1a22-4615-89a9-eda579d211d9 button.colab-df-convert');\n",
               "      buttonEl.style.display =\n",
               "        google.colab.kernel.accessAllowed ? 'block' : 'none';\n",
               "\n",
               "      async function convertToInteractive(key) {\n",
-              "        const element = document.querySelector('#df-b8d2fec5-8660-45ca-8161-d9b12e573576');\n",
+              "        const element = document.querySelector('#df-aca88677-1a22-4615-89a9-eda579d211d9');\n",
               "        const dataTable =\n",
               "          await google.colab.kernel.invokeFunction('convertToInteractive',\n",
               "                                                    [key], {});\n",
@@ -675,7 +983,7 @@
             }
           },
           "metadata": {},
-          "execution_count": 17
+          "execution_count": 10
         }
       ]
     },
@@ -796,9 +1104,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "QSdquMpHo8gi",
-        "outputId": "45dd6c32-536e-420a-9990-01d839b9c17d"
+        "outputId": "991397ee-8553-46a3-d7a9-14fb354ada40"
       },
-      "execution_count": null,
+      "execution_count": 11,
       "outputs": [
         {
           "output_type": "stream",
@@ -866,12 +1174,12 @@
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 293
+          "height": 310
         },
         "id": "CMNTSS23pA2y",
-        "outputId": "051960a3-de84-4e95-9f1a-1966d0b8dc89"
+        "outputId": "f274407a-895d-4ce2-9c31-82c5fe5034a7"
       },
-      "execution_count": null,
+      "execution_count": 12,
       "outputs": [
         {
           "output_type": "stream",
@@ -881,7 +1189,7 @@
             "rows: 100\n",
             "empty cells: 0\n",
             "rows with any empty cell: 0\n",
-            "time: 0.6 s for 100 compounds, about 0.4 min for 4,604\n"
+            "time: 0.5 s for 100 compounds, about 0.4 min for 4,604\n"
           ]
         },
         {
@@ -904,7 +1212,7 @@
             ],
             "text/html": [
               "\n",
-              "  <div id=\"df-0a29465b-b871-4e09-a68b-5cdcf9bd44bc\" class=\"colab-df-container\">\n",
+              "  <div id=\"df-a5685048-ab17-4be6-9cba-c01ceecf44bf\" class=\"colab-df-container\">\n",
               "    <div>\n",
               "<style scoped>\n",
               "    .dataframe tbody tr th:only-of-type {\n",
@@ -971,7 +1279,7 @@
               "    <div class=\"colab-df-buttons\">\n",
               "\n",
               "  <div class=\"colab-df-container\">\n",
-              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-0a29465b-b871-4e09-a68b-5cdcf9bd44bc')\"\n",
+              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-a5685048-ab17-4be6-9cba-c01ceecf44bf')\"\n",
               "            title=\"Convert this dataframe to an interactive table.\"\n",
               "            style=\"display:none;\">\n",
               "\n",
@@ -1023,12 +1331,12 @@
               "\n",
               "    <script>\n",
               "      const buttonEl =\n",
-              "        document.querySelector('#df-0a29465b-b871-4e09-a68b-5cdcf9bd44bc button.colab-df-convert');\n",
+              "        document.querySelector('#df-a5685048-ab17-4be6-9cba-c01ceecf44bf button.colab-df-convert');\n",
               "      buttonEl.style.display =\n",
               "        google.colab.kernel.accessAllowed ? 'block' : 'none';\n",
               "\n",
               "      async function convertToInteractive(key) {\n",
-              "        const element = document.querySelector('#df-0a29465b-b871-4e09-a68b-5cdcf9bd44bc');\n",
+              "        const element = document.querySelector('#df-a5685048-ab17-4be6-9cba-c01ceecf44bf');\n",
               "        const dataTable =\n",
               "          await google.colab.kernel.invokeFunction('convertToInteractive',\n",
               "                                                    [key], {});\n",
@@ -1057,7 +1365,269 @@
             }
           },
           "metadata": {},
-          "execution_count": 20
+          "execution_count": 12
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import time, warnings\n",
+        "import pandas as pd\n",
+        "from pathlib import Path\n",
+        "from pymatgen.core import Composition\n",
+        "from matminer.featurizers.composition import ElementProperty\n",
+        "\n",
+        "warnings.filterwarnings(\"ignore\")\n",
+        "\n",
+        "OUT = Path(\"mp_summary\")\n",
+        "# Removed .sample(100, random_state=0) to process all rows\n",
+        "t = pd.read_parquet(OUT / \"train_clean.parquet\", columns=[\"formula\", \"expt_gap\", \"pbe_gap\", \"delta_eg\", \"chemsys\"])\n",
+        "t = t.dropna(subset=[\"delta_eg\"]).reset_index(drop=True)\n",
+        "t[\"composition\"] = t[\"formula\"].map(Composition)\n",
+        "\n",
+        "ep = ElementProperty.from_preset(\"magpie\", impute_nan=True)\n",
+        "start = time.time()\n",
+        "# Set pbar=True if you want a progress bar for the full dataset\n",
+        "feat = ep.featurize_dataframe(t, \"composition\", ignore_errors=True, pbar=True)\n",
+        "secs = time.time() - start\n",
+        "\n",
+        "cols = ep.feature_labels()\n",
+        "print(\"features per compound:\", len(cols))\n",
+        "print(\"rows:\", len(feat))\n",
+        "print(\"empty cells:\", int(feat[cols].isna().sum().sum()))\n",
+        "print(\"rows with any empty cell:\", int(feat[cols].isna().any(axis=1).sum()))\n",
+        "print(f\"time: {secs:.1f} s ({secs / 60:.2f} min) for {len(feat)} compounds\")\n",
+        "\n",
+        "# Drop the pymatgen Composition object column before saving to parquet\n",
+        "feat.drop(columns=[\"composition\"]).to_parquet(OUT / \"train_magpie.parquet\")\n",
+        "print(\"saved mp_summary/train_magpie.parquet\")\n",
+        "\n",
+        "feat[cols[:4]].head()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 359,
+          "referenced_widgets": [
+            "7032e4dc61604ef8b457f135566dd660",
+            "8dee2dc873e74ec58cba94236eeaff47",
+            "4a0b070c03e44e1e82c53508b131eb71",
+            "e8371b7ed0a14a5dacb0f54bb40a9b6a",
+            "7b43d12974e74331891fdbf9917268d8",
+            "d192c83a21dd4c698ff79c1de7790b78",
+            "eb2e3ca43fa94920a2f84d779aa78d62",
+            "5ca1efc9e0094aeaa7626b0836e4a03d",
+            "dc8d9f8d94bb4f3eb8408d22fcde2e38",
+            "5bd6469dccd145738f474706a8871cba",
+            "6da83ef4f12747a9a559d71adcba66f9"
+          ]
+        },
+        "id": "xZ_X-bYRHXCO",
+        "outputId": "a2aae5b6-147a-4afc-9de6-c384504422db"
+      },
+      "execution_count": 13,
+      "outputs": [
+        {
+          "output_type": "display_data",
+          "data": {
+            "text/plain": [
+              "ElementProperty:   0%|          | 0/3606 [00:00<?, ?it/s]"
+            ],
+            "application/vnd.jupyter.widget-view+json": {
+              "version_major": 2,
+              "version_minor": 0,
+              "model_id": "7032e4dc61604ef8b457f135566dd660"
+            }
+          },
+          "metadata": {}
+        },
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "features per compound: 132\n",
+            "rows: 3606\n",
+            "empty cells: 0\n",
+            "rows with any empty cell: 0\n",
+            "time: 21.9 s (0.36 min) for 3606 compounds\n",
+            "saved mp_summary/train_magpie.parquet\n"
+          ]
+        },
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "   MagpieData minimum Number  MagpieData maximum Number  \\\n",
+              "0                       16.0                       79.0   \n",
+              "1                       35.0                       74.0   \n",
+              "2                        5.0                       47.0   \n",
+              "3                        8.0                       83.0   \n",
+              "4                       16.0                       47.0   \n",
+              "\n",
+              "   MagpieData range Number  MagpieData mean Number  \n",
+              "0                     63.0               47.400000  \n",
+              "1                     39.0               46.714286  \n",
+              "2                     42.0               33.500000  \n",
+              "3                     75.0               33.500000  \n",
+              "4                     31.0               29.000000  "
+            ],
+            "text/html": [
+              "\n",
+              "  <div id=\"df-0cc48e0d-eb35-450b-a67e-df3a7bffd1b8\" class=\"colab-df-container\">\n",
+              "    <div>\n",
+              "<style scoped>\n",
+              "    .dataframe tbody tr th:only-of-type {\n",
+              "        vertical-align: middle;\n",
+              "    }\n",
+              "\n",
+              "    .dataframe tbody tr th {\n",
+              "        vertical-align: top;\n",
+              "    }\n",
+              "\n",
+              "    .dataframe thead th {\n",
+              "        text-align: right;\n",
+              "    }\n",
+              "</style>\n",
+              "<table border=\"1\" class=\"dataframe\">\n",
+              "  <thead>\n",
+              "    <tr style=\"text-align: right;\">\n",
+              "      <th></th>\n",
+              "      <th>MagpieData minimum Number</th>\n",
+              "      <th>MagpieData maximum Number</th>\n",
+              "      <th>MagpieData range Number</th>\n",
+              "      <th>MagpieData mean Number</th>\n",
+              "    </tr>\n",
+              "  </thead>\n",
+              "  <tbody>\n",
+              "    <tr>\n",
+              "      <th>0</th>\n",
+              "      <td>16.0</td>\n",
+              "      <td>79.0</td>\n",
+              "      <td>63.0</td>\n",
+              "      <td>47.400000</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>1</th>\n",
+              "      <td>35.0</td>\n",
+              "      <td>74.0</td>\n",
+              "      <td>39.0</td>\n",
+              "      <td>46.714286</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>2</th>\n",
+              "      <td>5.0</td>\n",
+              "      <td>47.0</td>\n",
+              "      <td>42.0</td>\n",
+              "      <td>33.500000</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>3</th>\n",
+              "      <td>8.0</td>\n",
+              "      <td>83.0</td>\n",
+              "      <td>75.0</td>\n",
+              "      <td>33.500000</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>4</th>\n",
+              "      <td>16.0</td>\n",
+              "      <td>47.0</td>\n",
+              "      <td>31.0</td>\n",
+              "      <td>29.000000</td>\n",
+              "    </tr>\n",
+              "  </tbody>\n",
+              "</table>\n",
+              "</div>\n",
+              "    <div class=\"colab-df-buttons\">\n",
+              "\n",
+              "  <div class=\"colab-df-container\">\n",
+              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-0cc48e0d-eb35-450b-a67e-df3a7bffd1b8')\"\n",
+              "            title=\"Convert this dataframe to an interactive table.\"\n",
+              "            style=\"display:none;\">\n",
+              "\n",
+              "  <svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24px\" viewBox=\"0 -960 960 960\">\n",
+              "    <path d=\"M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z\"/>\n",
+              "  </svg>\n",
+              "    </button>\n",
+              "\n",
+              "  <style>\n",
+              "    .colab-df-container {\n",
+              "      display:flex;\n",
+              "      gap: 12px;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-convert {\n",
+              "      background-color: #E8F0FE;\n",
+              "      border: none;\n",
+              "      border-radius: 50%;\n",
+              "      cursor: pointer;\n",
+              "      display: none;\n",
+              "      fill: #1967D2;\n",
+              "      height: 32px;\n",
+              "      padding: 0 0 0 0;\n",
+              "      width: 32px;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-convert:hover {\n",
+              "      background-color: #E2EBFA;\n",
+              "      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);\n",
+              "      fill: #174EA6;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-buttons div {\n",
+              "      margin-bottom: 4px;\n",
+              "    }\n",
+              "\n",
+              "    [theme=dark] .colab-df-convert {\n",
+              "      background-color: #3B4455;\n",
+              "      fill: #D2E3FC;\n",
+              "    }\n",
+              "\n",
+              "    [theme=dark] .colab-df-convert:hover {\n",
+              "      background-color: #434B5C;\n",
+              "      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);\n",
+              "      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));\n",
+              "      fill: #FFFFFF;\n",
+              "    }\n",
+              "  </style>\n",
+              "\n",
+              "    <script>\n",
+              "      const buttonEl =\n",
+              "        document.querySelector('#df-0cc48e0d-eb35-450b-a67e-df3a7bffd1b8 button.colab-df-convert');\n",
+              "      buttonEl.style.display =\n",
+              "        google.colab.kernel.accessAllowed ? 'block' : 'none';\n",
+              "\n",
+              "      async function convertToInteractive(key) {\n",
+              "        const element = document.querySelector('#df-0cc48e0d-eb35-450b-a67e-df3a7bffd1b8');\n",
+              "        const dataTable =\n",
+              "          await google.colab.kernel.invokeFunction('convertToInteractive',\n",
+              "                                                    [key], {});\n",
+              "        if (!dataTable) return;\n",
+              "\n",
+              "        const docLinkHtml = 'Like what you see? Visit the ' +\n",
+              "          '<a target=\"_blank\" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'\n",
+              "          + ' to learn more about interactive tables.';\n",
+              "        element.innerHTML = '';\n",
+              "        dataTable['output_type'] = 'display_data';\n",
+              "        await google.colab.output.renderOutput(dataTable, element);\n",
+              "        const docLink = document.createElement('div');\n",
+              "        docLink.innerHTML = docLinkHtml;\n",
+              "        element.appendChild(docLink);\n",
+              "      }\n",
+              "    </script>\n",
+              "  </div>\n",
+              "\n",
+              "\n",
+              "    </div>\n",
+              "  </div>\n"
+            ],
+            "application/vnd.google.colaboratory.intrinsic+json": {
+              "type": "dataframe",
+              "summary": "{\n  \"name\": \"feat[cols[:4]]\",\n  \"rows\": 5,\n  \"fields\": [\n    {\n      \"column\": \"MagpieData minimum Number\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 11.683321445547923,\n        \"min\": 5.0,\n        \"max\": 35.0,\n        \"num_unique_values\": 4,\n        \"samples\": [\n          35.0,\n          8.0,\n          16.0\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"MagpieData maximum Number\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 17.635192088548397,\n        \"min\": 47.0,\n        \"max\": 83.0,\n        \"num_unique_values\": 4,\n        \"samples\": [\n          74.0,\n          83.0,\n          79.0\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"MagpieData range Number\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 18.303005217723125,\n        \"min\": 31.0,\n        \"max\": 75.0,\n        \"num_unique_values\": 5,\n        \"samples\": [\n          39.0,\n          31.0,\n          42.0\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"MagpieData mean Number\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 8.45275344584985,\n        \"min\": 29.0,\n        \"max\": 47.4,\n        \"num_unique_values\": 4,\n        \"samples\": [\n          46.714285714285715,\n          29.0,\n          47.4\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    }\n  ]\n}"
+            }
+          },
+          "metadata": {},
+          "execution_count": 13
         }
       ]
     }
